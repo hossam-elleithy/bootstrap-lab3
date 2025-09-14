@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduSite - Learn Online</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    .hero {
+      background: linear-gradient(to right, #6a11cb, #2575fc);
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+    .category-box {
+      background: #f8f9fa;
+      padding: 30px;
+      border-radius: 10px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .category-box:hover {
+      transform: translateY(-5px);
+    }
+    .footer {
+      background: #212529;
+      color: #ccc;
+      padding: 40px 20px;
+    }
+    .footer a {
+      color: #ccc;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<!-- 1. Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">EduSite</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navmenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- 2. Hero Section -->
+<section class="hero">
+  <div class="container">
+    <h1 class="display-4 fw-bold">Start Learning Today!</h1>
+    <p class="lead">Join thousands of students and access world-class online courses at your fingertips.</p>
+    <a href="#" class="btn btn-light btn-lg mt-3">Browse Courses</a>
+  </div>
+</section>
+
+<!-- 3. Course Categories -->
+<section class="py-5">
+  <div class="container text-center">
+    <h2 class="mb-4">Course Categories</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="category-box">
+          <i class="bi bi-code-slash fs-1 text-primary"></i>
+          <h4 class="mt-3">Programming</h4>
+          <p>Learn coding from beginner to advanced with expert instructors.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="category-box">
+          <i class="bi bi-bar-chart-line fs-1 text-success"></i>
+          <h4 class="mt-3">Business</h4>
+          <p>Master entrepreneurship, management, and marketing skills.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="category-box">
+          <i class="bi bi-brush fs-1 text-danger"></i>
+          <h4 class="mt-3">Design</h4>
+          <p>Explore graphic design, UI/UX, and creative arts courses.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Featured Courses -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Featured Courses</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://via.placeholder.com/400x200" class="card-img-top" alt="Course">
+          <div class="card-body">
+            <h5 class="card-title">Web Development Bootcamp</h5>
+            <p class="card-text">Instructor: John Doe</p>
+            <a href="#" class="btn btn-primary">Enroll</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://via.placeholder.com/400x200" class="card-img-top" alt="Course">
+          <div class="card-body">
+            <h5 class="card-title">Digital Marketing 101</h5>
+            <p class="card-text">Instructor: Sarah Lee</p>
+            <a href="#" class="btn btn-primary">Enroll</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://via.placeholder.com/400x200" class="card-img-top" alt="Course">
+          <div class="card-body">
+            <h5 class="card-title">Graphic Design Basics</h5>
+            <p class="card-text">Instructor: Alex Kim</p>
+            <a href="#" class="btn btn-primary">Enroll</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Student Feedbacks -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">What Our Students Say</h2>
+    <div id="feedbackCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner text-center">
+        <div class="carousel-item active">
+          <img src="https://via.placeholder.com/80" class="rounded-circle mb-3" alt="Student">
+          <h5>Emily Watson</h5>
+          <p class="text-muted">"This platform transformed my career. The courses are amazing!"</p>
+        </div>
+        <div class="carousel-item">
+          <img src="https://via.placeholder.com/80" class="rounded-circle mb-3" alt="Student">
+          <h5>Michael Brown</h5>
+          <p class="text-muted">"Great instructors and very practical lessons. Highly recommended."</p>
+        </div>
+        <div class="carousel-item">
+          <img src="https://via.placeholder.com/80" class="rounded-circle mb-3" alt="Student">
+          <h5>Sophia Davis</h5>
+          <p class="text-muted">"Easy to use, flexible, and top-quality content."</p>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#feedbackCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#feedbackCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- 6. FAQ Section -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Frequently Asked Questions</h2>
+    <div class="accordion" id="faqAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="q1">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#a1">
+            How do I enroll in a course?
+          </button>
+        </h2>
+        <div id="a1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Simply click on the "Enroll" button under the course you want and follow the steps.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="q2">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a2">
+            Are the courses self-paced?
+          </button>
+        </h2>
+        <div id="a2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Yes, all our courses are self-paced, allowing you to learn anytime, anywhere.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="q3">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a3">
+            Do I get a certificate after completing a course?
+          </button>
+        </h2>
+        <div id="a3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Yes, after successfully completing a course, you’ll receive a verified certificate.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4">
+        <h5>About EduSite</h5>
+        <p>EduSite is an online learning platform that empowers students with knowledge and skills for the future.</p>
+      </div>
+      <div class="col-md-4">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Courses</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h5>Contact Us</h5>
+        <p>Email: info@edusite.com</p>
+        <p>Phone: +123 456 7890</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
